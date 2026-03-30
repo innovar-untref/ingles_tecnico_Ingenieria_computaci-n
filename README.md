@@ -1,1 +1,1 @@
-# ingles_tecnico_Ingenieria_computaci-n
+# ingles_tecnico_Ingenieria_computacion
